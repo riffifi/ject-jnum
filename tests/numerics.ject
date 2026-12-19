@@ -5,13 +5,13 @@ import "string" as strings
 assert(numbers.PI > 3.14 and numbers.PI < 3.15, "jnum.PI is exported")
 assert(numbers.E > 2.71 and numbers.E < 2.72, "jnum.E is exported")
 
-let values = numbers.arange(1, 6)
-assert(numbers.shape(values) == [5], "arange shape")
-assert(numbers.to_array(values) == [1.0, 2.0, 3.0, 4.0, 5.0], "arange values")
-assert(numbers.sum(values) == 15.0, "sum")
-assert(numbers.mean(values) == 3.0, "mean")
+let samples = numbers.arange(1, 6)
+assert(numbers.shape(samples) == [5], "arange shape")
+assert(numbers.to_array(samples) == [1.0, 2.0, 3.0, 4.0, 5.0], "arange values")
+assert(numbers.sum(samples) == 15.0, "sum")
+assert(numbers.mean(samples) == 3.0, "mean")
 
-let matrix = numbers.reshape(values, [1, 5])
+let matrix = numbers.reshape(samples, [1, 5])
 assert(numbers.shape(matrix) == [1, 5], "reshape")
 assert(numbers.shape(numbers.transpose(matrix)) == [5, 1], "transpose")
 
